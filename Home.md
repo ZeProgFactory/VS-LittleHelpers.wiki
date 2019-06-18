@@ -15,3 +15,4 @@ https://docs.microsoft.com/en-us/visualstudio/mac/extending-visual-studio-mac?vi
 
 IDM_VS_CTXT_ITEMNODE   
 https://github.com/madskristensen/FileDiffer  
+https://ci.appveyor.com/signup/free   
