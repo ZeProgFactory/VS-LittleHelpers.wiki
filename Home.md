@@ -16,3 +16,11 @@ https://docs.microsoft.com/en-us/visualstudio/mac/extending-visual-studio-mac?vi
 IDM_VS_CTXT_ITEMNODE   
 https://github.com/madskristensen/FileDiffer  
 https://ci.appveyor.com/signup/free   
+
+  
+Adding SubMenu to Visual Studio Project Item Node  
+https://stackoverflow.com/questions/19741658/adding-submenu-to-visual-studio-project-item-node  
+  
+Common Context Menu Constants   
+https://blogs.msdn.microsoft.com/martintracy/2006/05/16/common-context-menu-constants/   
+
