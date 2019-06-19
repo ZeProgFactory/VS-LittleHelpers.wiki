@@ -23,4 +23,8 @@ https://stackoverflow.com/questions/19741658/adding-submenu-to-visual-studio-pro
   
 Common Context Menu Constants   
 https://blogs.msdn.microsoft.com/martintracy/2006/05/16/common-context-menu-constants/   
+   
+Moniker Browser   
+Extension adds Moniker Browser tool window with lists of Visual Studio known monikers with preview. Window contains KnownMonikers which could be used within Visual Studio Extensions.  
+https://marketplace.visualstudio.com/items?itemName=misaz.VisualStudioMonikerBrowser
 
