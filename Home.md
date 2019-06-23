@@ -8,9 +8,6 @@ Mads Kristensen
 //Build/ 2016 - Visual Studio 2015 Extensibility   
 https://channel9.msdn.com/events/Build/2016/B886   
 https://github.com/madskristensen/ExtensibilityTools   
-   
-Extending Visual Studio for Mac - Visual Studio 2019 for Mac | Microsoft Docs  
-https://docs.microsoft.com/en-us/visualstudio/mac/extending-visual-studio-mac?view=vsmac-2019&WT.mc_id=email  
 
 
 IDM_VS_CTXT_ITEMNODE   
